@@ -1,0 +1,18 @@
+# Основные зависимости (обязательно)
+python-dotenv==1.0.1
+python-telegram-bot==21.11.1
+openai==1.68.2
+pydantic==2.10.6
+reportlab==4.2.5
+
+# Опционально: ChromaDB для векторного RAG
+# Требует Microsoft C++ Build Tools на Windows
+# Если не устанавливается - бот автоматически использует CSV-режим
+# chromadb==0.6.3
+
+# Опционально: парсинг больших PDF и чанкирование
+# Нужно для загрузки 100+ страничных документов в ChromaDB
+# langchain>=0.1.0
+# langchain-community>=0.0.10
+# PyPDF2>=3.0.0
+# tiktoken>=0.5.0
